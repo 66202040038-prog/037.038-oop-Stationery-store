@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ร้านขายอุปกรณ์การเรียน</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+        .product {
+            background: white;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #total {
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🛒 ร้านค้าออนไลน์</h1>
+
+    <div class="product">
+        <h2>ปากกา</h2>
+        <p>ราคา: 10 บาท</p>
+        <button onclick="addPrice(10)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ดินสอ</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>สมุด</h2>
+        <p>ราคา: 15 บาท</p>
+        <button onclick="addPrice(15)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>โพสอิท</h2>
+        <p>ราคา: 25 บาท</p>
+        <button onclick="addPrice(25)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ปากกาลบได้</h2>
+        <p>ราคา: 30 บาท</p>
+        <button onclick="addPrice(30)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กรรไกร</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ไม้บรรทัด</h2>
+        <p>ราคา: 10 บาท</p>
+        <button onclick="addPrice(10)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กาว</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ยางลบ</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>สีไม้</h2>
+        <p>ราคา: 155 บาท</p>
+        <button onclick="addPrice(155)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>สีเทียน</h2>
+        <p>ราคา: 65 บาท</p>
+        <button onclick="addPrice(65)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>วงเวียน</h2>
+        <p>ราคา: 65 บาท</p>
+        <button onclick="addPrice(65)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เครื่องคิดเลข</h2>
+        <p>ราคา: 25 บาท</p>
+        <button onclick="addPrice(25)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กล่องดินสอ</h2>
+        <p>ราคา: 250 บาท</p>
+        <button onclick="addPrice(250)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กบเหลา</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กระดาษ a4</h2>
+        <p>ราคา: 100 บาท</p>
+        <button onclick="addPrice(100)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>สมุดโน้ต</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>กระดาษ 100 ปอด์น</h2>
+        <p>ราคา: 55 บาท</p>
+        <button onclick="addPrice(55)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ไม้เมตร</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>กระเป๋าสะพาย</h2>
+        <p>ราคา: 350 บาท</p>
+        <button onclick="addPrice(350)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ครึ่งวงกลม</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ดินสอกด</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ไส้ดินสอกด</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>สมุดโน้ต</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div><div class="product">
+        <h2>น้ำยาลบคำผิด</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ปากกาเน้นข้อความ</h2>
+        <p>ราคา: 35 บาท</p>
+        <button onclick="addPrice(35)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>แฟ้มใส่เอกสาร</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>สันรูด</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>แม็กซ์</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ไส้แม็ก</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>คัตเตอร์</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>เทปใส</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ไม้ฉาก</h2>
+        <p>ราคา: 25 บาท</p>
+        <button onclick="addPrice(25)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ปากกาเมจิก</h2>
+        <p>ราคา: 25 บาท</p>
+        <button onclick="addPrice(25)">เพิ่มลงตะกร้า</button>
+    </div><div class="product">
+        <h2>สีน้ำ</h2>
+        <p>ราคา: 55 บาท</p>
+        <button onclick="addPrice(55)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>สีชอล์ก</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>จานสี</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div><div class="product">
+        <h2>พู่กัน</h2>
+        <p>ราคา: 45 บาท</p>
+        <button onclick="addPrice(45)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ดินน้ำมัน</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ปากกาไวท์บอร์ด</h2>
+        <p>ราคา: 15 บาท</p>
+        <button onclick="addPrice(15)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>แปรงลบไวท์บอร์ด</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ซองเอกสารสีน้ำตาล</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <hr>
+    <p id="total">ราคารวม: 0 บาท</p>
+
+    <script>
+        let total = 0;
+
+        function addPrice(price) {
+            total += price;
+            document.getElementById("total").innerHTML =
+                "ราคารวม: " + total + " บาท";
+        }
+   
+</script>
+
+</body>
+</html>
+<hr>
+
+<h2>🧾 รายการสินค้าในตะกร้า</h2>
+<ul id="cart-list"></ul>
+
+<p id="count">จำนวนสินค้า: 0 ชิ้น</p>
+<p id="total">ราคารวม: 0 บาท</p>
+
+<button onclick="clearCart()" style="background:red;">
+    ล้างตะกร้า
+</button>
+
+<script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    function addProduct(name, price) {
+        const product = { name: name, price: price };
+        cart.push(product);
+        saveCart();
+        renderCart();
+    }
+
+    function renderCart() {
+        const cartList = document.getElementById("cart-list");
+        cartList.innerHTML = "";
+
+        let total = 0;
+
+        cart.forEach((item, index) => {
+            total += item.price;
+
+            const li = document.createElement("li");
+            li.textContent = item.name + " - " + item.price + " บาท";
+            cartList.appendChild(li);
+        });
+
+        document.getElementById("total").innerHTML =
+            "ราคารวม: " + total + " บาท";
+
+        document.getElementById("count").innerHTML =
+            "จำนวนสินค้า: " + cart.length + " ชิ้น";
+    }
+
+    function clearCart() {
+        cart = [];
+        saveCart();
+        renderCart();
+    }
+
+    function saveCart() {
+        localStorage.setItem("cart", JSON.stringify(cart));
+    }
+
+    renderCart();
+</script>
